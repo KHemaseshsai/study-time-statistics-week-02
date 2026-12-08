@@ -1,0 +1,44 @@
+Python 3.13.5, NumPy 2.3.5, Matplotlib 3.10.8
+Quiz marks: [43.0, 54.0, 51.0, 63.0, 67.0, 75.0, 79.0, 85.0]
+Fictional data; variance in hours squared.
+
+Normal: [1.0, 2.0, 2.0, 3.0, 3.0, 4.0, 4.0, 5.0]
+mean: 3
+median: 3
+population_variance: 1.5
+sample_variance: 1.714285714
+population_std: 1.224744871
+sample_std: 1.309307341
+dot_product: 1684
+population_covariance: 16.625
+sample_covariance: 19
+correlation: 0.9900454861
+
+Outlier: [1.0, 2.0, 2.0, 3.0, 3.0, 4.0, 4.0, 25.0]
+mean: 5.5
+median: 3
+population_variance: 55.25
+sample_variance: 63.14285714
+population_std: 7.433034374
+sample_std: 7.946247992
+dot_product: 3384
+population_covariance: 67.5625
+sample_covariance: 77.21428571
+correlation: 0.662946823
+
+Constant: [5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0]
+mean: 5
+median: 5
+population_variance: 0
+sample_variance: 0
+population_std: 0
+sample_std: 0
+dot_product: 2585
+population_covariance: 0
+sample_covariance: 0
+correlation: undefined (zero standard deviation)
+
+Gradient descent: L(x)=(x-3)^2, x0=0, 50 updates
+rate=0.01: initial=9, first=8.6436, final=1.193576003, x=1.90749096, strictly decreasing=True
+rate=0.05: initial=9, first=7.29, final=0.00023905259, x=2.984538674, strictly decreasing=True
+rate=0.10: initial=9, first=5.76, final=1.833332379e-09, x=2.999957183, strictly decreasing=True
